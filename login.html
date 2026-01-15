@@ -1,0 +1,58 @@
+\<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login | RR Enterprises</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="../css/auth-style.css">
+</head>
+
+<body class="auth-body">
+
+<div class="auth-container">
+
+    <!-- LEFT BRAND -->
+    <div class="auth-left">
+        <img src="../images/logo.jpg" alt="RR Enterprises Logo">
+        <h1>RR Enterprises</h1>
+        <p>Premium Defence Uniform Accessories</p>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="auth-right">
+        <h2>Welcome Back</h2>
+        <p class="sub-text">Login to continue</p>
+
+        <form onsubmit="login(event)">
+
+            <div class="input-box">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="loginEmail" placeholder="Email Address" required>
+            </div>
+
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="loginPass" placeholder="Password" required>
+            </div>
+
+            <button type="submit" class="auth-btn">Login</button>
+
+            <p class="auth-switch">
+                New here?
+                <a href="signup.html">Create an account</a>
+            </p>
+
+        </form>
+    </div>
+
+</div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

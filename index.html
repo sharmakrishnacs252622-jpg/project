@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- SEO -->
+    <title>RR Enterprises | Defence Uniform Epaulettes & Badges</title>
+    <meta name="description" content="Buy premium defence uniform epaulettes, rank badges & accessories. Trusted by professionals across India. COD available.">
+    <meta name="keywords" content="epaulettes, uniform accessories, defence badges, army epaulettes, police rank badges">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="main-header">
+
+    <!-- LEFT GROUP -->
+    <div class="header-left">
+        <a href="index.html">
+            <img src="images/logo.jpg" class="logo" alt="RR Enterprises Logo">
+        </a>
+
+        <nav class="main-nav" id="mobileMenu">
+            <a class="active" href="index.html">Home</a>
+            <a href="pages/shop.html">Shop</a>
+            <a href="pages/about.html">About</a>
+            <a href="pages/contact.html">Contact</a>
+            <a href="pages/login.html" class="login-btn">
+            <i class="fa-solid fa-user"></i> Login
+             </a>
+        </nav>
+    </div>
+
+    <!-- RIGHT GROUP -->
+    <div class="header-right">
+
+        <div class="header-search">
+            <input type="text" id="globalSearch" placeholder="Search epaulettes, ranks, badges…">
+            <button>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <a href="pages/cart.html" class="cart-link">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cart-count">0</span>
+        </a>
+
+    </div>
+
+</header>
+
+<!-- HAMBURGER (MOBILE) -->
+<div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+
+<!-- ================= HERO SLIDER ================= -->
+<section class="slider">
+
+    <div class="slide active">
+        <img src="images/slide1.jpg" alt="Navy Epaulettes">
+        <div class="slide-content">
+            <h1>Premium Navy Epaulettes</h1>
+            <p>Trusted by Professionals</p>
+            <a href="pages/shop.html" class="btn-shop">Shop Now</a>
+        </div>
+    </div>
+
+    <div class="slide">
+        <video src="videos/slide-video.mp4" autoplay muted loop></video>
+        <div class="slide-content">
+            <h1>Defence Grade Quality</h1>
+            <p>Built to Last</p>
+            <a href="pages/shop.html" class="btn-shop">Explore</a>
+        </div>
+    </div>
+
+    <div class="slide">
+        <img src="images/slide2.jpg" alt="Officer Rank">
+        <div class="slide-content">
+            <h1>Officer Rank Collection</h1>
+            <p>Official & Durable</p>
+            <a href="pages/shop.html" class="btn-shop">Buy Now</a>
+        </div>
+    </div>
+
+</section>
+
+<!-- SLIDER DOTS -->
+<div class="slider-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+</div>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="categories">
+    <h2>Shop by Category</h2>
+
+    <div class="category-grid">
+        <div class="cat-card">Officer Epaulettes</div>
+        <div class="cat-card">Cadet Epaulettes</div>
+        <div class="cat-card">Ceremonial</div>
+        <div class="cat-card">Training</div>
+    </div>
+</section>
+
+<!-- ================= FEATURED PRODUCTS ================= -->
+<section id="featured-products">
+    <h2>Featured Products</h2>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="images/epaulette1.jpg">
+            <h3>Premium Uniform Rank Epaulettes</h3>
+            <p class="price">₹799</p>
+            <button onclick="addToCart('Premium Uniform Rank Epaulettes',799,'images/epaulette1.jpg')">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/epaulette2.jpg">
+            <h3>Officer Rank Shoulder Badge</h3>
+            <p class="price">₹899</p>
+            <button onclick="addToCart('Officer Rank Shoulder Badge',899,'images/epaulette2.jpg')">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/epaulette3.jpg">
+            <h3>Security Rank Epaulettes</h3>
+            <p class="price">₹699</p>
+            <button onclick="addToCart('Security Rank Epaulettes',699,'images/epaulette3.jpg')">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= OFFER ================= -->
+<section class="offer">
+    <h2>🔥 Big Sale – 50% OFF</h2>
+    <p>Limited time offer on selected items</p>
+    <a href="pages/shop.html" class="btn-shop">Grab Now</a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-left">
+            <h3>RR Enterprises</h3>
+            <p>Premium Defence Uniform Accessories – India</p>
+        </div>
+
+        <div class="footer-right">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<!-- TOAST -->
+<div id="toast"></div>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>

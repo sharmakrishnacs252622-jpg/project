@@ -1,0 +1,167 @@
+/* ===============================
+   BASE
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.auth-body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #061628, #0b2a4a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* ===============================
+   CONTAINER
+================================ */
+.auth-container {
+    width: 100%;
+    max-width: 900px;
+    background: #fff;
+    border-radius: 22px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+}
+
+/* ===============================
+   LEFT PANEL
+================================ */
+.auth-left {
+    width: 45%;
+    background: linear-gradient(135deg, #0b1d33, #143a63);
+    color: #fff;
+    padding: 60px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-left img {
+    width: 90px;
+    margin-bottom: 20px;
+}
+
+.auth-left h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.auth-left p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* ===============================
+   RIGHT PANEL
+================================ */
+.auth-right {
+    width: 55%;
+    padding: 60px 50px;
+}
+
+.auth-right h2 {
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+.sub-text {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* ===============================
+   INPUTS
+================================ */
+.input-box {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.input-box i {
+    position: absolute;
+    top: 50%;
+    left: 18px;
+    transform: translateY(-50%);
+    color: #777;
+    font-size: 16px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 14px 16px 14px 48px;
+    border-radius: 40px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #c9a24d;
+    box-shadow: 0 0 0 3px rgba(201,162,77,0.2);
+}
+
+/* ===============================
+   BUTTON
+================================ */
+.auth-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #c9a24d, #e4c675);
+    border: none;
+    padding: 14px;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.25);
+}
+
+.auth-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.35);
+}
+
+/* ===============================
+   LINK
+================================ */
+.auth-switch {
+    margin-top: 22px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.auth-switch a {
+    color: #0b2a4a;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+
+    .auth-container {
+        flex-direction: column;
+    }
+
+    .auth-left {
+        width: 100%;
+        text-align: center;
+        padding: 40px 30px;
+    }
+
+    .auth-right {
+        width: 100%;
+        padding: 40px 30px;
+    }
+}

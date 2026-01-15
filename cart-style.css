@@ -1,0 +1,252 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html, body {
+    min-height: 100%;
+    overflow-x: hidden;
+    background: #f5f7fa;
+}
+
+/* ================= HEADER ================= */
+#header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: linear-gradient(135deg, #071a2e, #0b2a4a);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 8%;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+#header .logo {
+    height: 45px;
+}
+
+/* ================= NAVBAR ================= */
+#navbar {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+#navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+}
+
+#navbar a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 2px;
+    background: #c9a24d;
+    transition: .3s;
+}
+
+#navbar a:hover::after,
+#navbar a.active::after {
+    width: 100%;
+}
+
+/* ================= CART ICON ================= */
+.cart-link {
+    position: relative;
+}
+
+#cart-count {
+    position: absolute;
+    top: -8px;
+    right: -12px;
+    width: 18px;
+    height: 18px;
+    background: crimson;
+    color: #fff;
+    font-size: 12px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ================= CART PAGE ================= */
+.cart-page {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 8% 160px; /* 🔥 bottom fix */
+    min-height: calc(100vh - 120px);
+}
+
+.cart-page h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #0b1d33;
+}
+
+/* ================= CART ITEMS ================= */
+#cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* ================= SINGLE ITEM ================= */
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.10);
+}
+
+.cart-item img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    background: #f5f7fa;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.cart-info {
+    flex: 1;
+}
+
+.cart-info h4 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.cart-info p {
+    font-weight: 600;
+    color: #1a73e8;
+}
+
+/* ================= QTY ================= */
+.qty-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.qty-box span {
+    min-width: 24px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.qty-box button {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 8px;
+    background: #0b1d33;
+    color: #fff;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.qty-box button:hover {
+    background: #c9a24d;
+    color: #000;
+}
+
+.qty-box button:last-child {
+    background: #e74c3c;
+}
+
+.qty-box button:last-child:hover {
+    background: #c0392b;
+}
+
+/* ================= CART SUMMARY ================= */
+.cart-summary {
+    margin-top: 40px;
+    background: linear-gradient(135deg, #071a2e, #0b2a4a);
+    padding: 26px 30px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+}
+
+.cart-summary h3 {
+    color: #fff;
+    font-size: 24px;
+}
+
+.primary-btn {
+    background: linear-gradient(135deg, #c9a24d, #e4c675);
+    color: #0a1f33;
+    padding: 12px 34px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* ================= EMPTY ================= */
+#cart-items p {
+    text-align: center;
+    padding: 50px 0;
+    color: #666;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+    #header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 5%;
+    }
+
+    .cart-page {
+        padding: 0 5% 200px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-summary {
+        flex-direction: column;
+        gap: 18px;
+        text-align: center;
+    }
+}
+
+/* REMOVE BUTTON */
+.remove-btn {
+    background: crimson;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.remove-btn:hover {
+    background: darkred;
+}
